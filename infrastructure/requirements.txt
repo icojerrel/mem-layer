@@ -1,0 +1,6 @@
+# Infrastructure requirements
+python-json-logger>=2.0.0
+matplotlib>=3.5.0
+seaborn>=0.12.0
+flask>=2.3.0
+numpy>=1.24.0
